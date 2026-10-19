@@ -25,10 +25,3 @@ Packages only exist while the program is running; there is no file saving. The s
 
 ## Documentation
 See `docs/design.md`, `docs/pseudocode.md`, `docs/analysis.md`, and `docs/test-plan.md`.
-
-## References
-- Course assignment: Package Delivery Tracking System (CISC 211, 2026).
-- Course lectures: [Arrays](https://d-khan.github.io/cisc-courses/data-structures/lectures/arrays/), [Searching and Big-O](https://d-khan.github.io/cisc-courses/data-structures/lectures/searching_and_big_O_notation/), [Sorting](https://d-khan.github.io/cisc-courses/data-structures/lectures/sorting-algorithms/), [Hash Tables](https://d-khan.github.io/cisc-courses/data-structures/lectures/hash-tables/), [Queues](https://d-khan.github.io/cisc-courses/data-structures/lectures/queues/).
-- [cppreference C++ containers](https://en.cppreference.com/w/cpp/container).
-
-Only keep references you actually consulted when preparing your submission.
